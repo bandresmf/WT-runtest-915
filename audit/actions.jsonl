@@ -4,3 +4,8 @@
 {"ts": "2025-09-15T20:41:59Z", "action": "register-animal", "animal_id": "WT-finaldryrun03", "sex": "F", "weight": "305g"}
 {"ts": "2025-09-15T20:44:07Z", "action": "register-animal", "animal_id": "WT-finaldryrun04", "sex": "F", "weight": "320g"}
 {"ts": "2025-09-15T20:44:27Z", "action": "register-animal", "animal_id": "WT-finaldryrun05", "sex": "F", "weight": "315g"}
+{"ts": "2025-09-15T20:55:13Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun01", "stage": "VIRAL", "aliquot_underlay_id": "CDC1", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "1E8C"}}}
+{"ts": "2025-09-15T20:55:48Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun02", "stage": "VIRAL", "aliquot_underlay_id": "CC1", "viral_aliquot_assignment": {"virus": {"agent": "Cre-mCherry", "label": "F1CA"}}}
+{"ts": "2025-09-15T20:56:22Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun03", "stage": "VIRAL", "aliquot_underlay_id": "CDC2", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "38B3"}}}
+{"ts": "2025-09-15T20:56:57Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun04", "stage": "VIRAL", "aliquot_underlay_id": "CDC3", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "0830"}}}
+{"ts": "2025-09-15T20:57:22Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun05", "stage": "VIRAL", "aliquot_underlay_id": "CDC4", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "51F4"}}}

@@ -1,0 +1,5 @@
+ANIMAL:WT-finaldryrun02
+STAGE:VIRUS
+VIRAL ALIQUOT UNDERLYING ID:CC1
+VIRAL ASSIGNMENT:{'virus': {'agent': 'Cre-mCherry', 'label': 'F1CA'}}
+TS:2025-09-15T20:55:48Z
