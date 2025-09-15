@@ -1,0 +1,65 @@
+{
+  "seed": "202509151755",
+  "assignments": {
+    "WT-finaldryrun01": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "94A2"
+      }
+    },
+    "WT-finaldryrun02": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "D192"
+      }
+    },
+    "WT-finaldryrun03": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "B9AE"
+      }
+    },
+    "WT-finaldryrun04": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "B193"
+      }
+    },
+    "WT-finaldryrun05": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "7B52"
+      }
+    },
+    "WT-finaldryrun06": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "47CE"
+      }
+    },
+    "WT-finaldryrun07": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "F36C"
+      }
+    },
+    "WT-finaldryrun08": {
+      "physiology": {
+        "agent": "saline",
+        "label": "6942"
+      }
+    },
+    "WT-finaldryrun09": {
+      "physiology": {
+        "agent": "CNO",
+        "label": "3090"
+      }
+    },
+    "WT-finaldryrun10": {
+      "physiology": {
+        "agent": "saline",
+        "label": "EED7"
+      }
+    }
+  }
+}
