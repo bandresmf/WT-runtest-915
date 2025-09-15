@@ -1,0 +1,6 @@
+2025-09-15T20:38:49Z | INIT-DUAL | study_id=reticulospinal_inhibition_BLINDER | role=BLINDER | mode=only
+2025-09-15T20:41:05Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun01 | sex=F | weight=334g
+2025-09-15T20:41:32Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun02 | sex=F | weight=430g
+2025-09-15T20:41:59Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun03 | sex=F | weight=305g
+2025-09-15T20:44:07Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun04 | sex=F | weight=320g
+2025-09-15T20:44:27Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun05 | sex=F | weight=315g
