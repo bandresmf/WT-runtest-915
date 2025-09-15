@@ -19,3 +19,13 @@
 2025-09-15T21:31:31Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun08 | stage=VIRAL | aliquot_underlay_id=CDC6 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': '7706'}}
 2025-09-15T21:31:54Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun09 | stage=VIRAL | aliquot_underlay_id=CDC7 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': 'CCCF'}}
 2025-09-15T21:32:32Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun10 | stage=VIRAL | aliquot_underlay_id=CDC8 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': 'FCCE'}}
+2025-09-15T22:03:17Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun01 | syringe_underlay_id=CNO1BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': '94A2'}}
+2025-09-15T22:12:02Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun02 | syringe_underlay_id=CNO2BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': 'D192'}}
+2025-09-15T22:12:34Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun03 | syringe_underlay_id=CNO3BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': 'B9AE'}}
+2025-09-15T22:12:59Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun04 | syringe_underlay_id=CNO4BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': 'B193'}}
+2025-09-15T22:13:36Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun05 | syringe_underlay_id=CNO5BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': '7B52'}}
+2025-09-15T22:14:01Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun06 | syringe_underlay_id=CNO6BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': '47CE'}}
+2025-09-15T22:14:30Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun07 | syringe_underlay_id=CNO7BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': 'F36C'}}
+2025-09-15T22:14:52Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun08 | syringe_underlay_id=SAL1BATCH20250915 | assignment={'physiology': {'agent': 'saline', 'label': '6942'}}
+2025-09-15T22:15:20Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun09 | syringe_underlay_id=CNO8BATCH20250915 | assignment={'physiology': {'agent': 'CNO', 'label': '3090'}}
+2025-09-15T22:15:50Z | OVERLAY-PHYSIOLOGY | animal_id=WT-finaldryrun10 | syringe_underlay_id=SAL2BATCH20250915 | assignment={'physiology': {'agent': 'saline', 'label': 'EED7'}}

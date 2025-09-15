@@ -19,3 +19,13 @@
 {"ts": "2025-09-15T21:31:31Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun08", "stage": "VIRAL", "aliquot_underlay_id": "CDC6", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "7706"}}}
 {"ts": "2025-09-15T21:31:54Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun09", "stage": "VIRAL", "aliquot_underlay_id": "CDC7", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "CCCF"}}}
 {"ts": "2025-09-15T21:32:32Z", "action": "overlay-aliquot", "animal_id": "WT-finaldryrun10", "stage": "VIRAL", "aliquot_underlay_id": "CDC8", "viral_aliquot_assignment": {"virus": {"agent": "Cre-DREADD-mCherry", "label": "FCCE"}}}
+{"ts": "2025-09-15T22:03:17Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun01", "syringe_underlay_id": "CNO1BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "94A2"}}}
+{"ts": "2025-09-15T22:12:02Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun02", "syringe_underlay_id": "CNO2BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "D192"}}}
+{"ts": "2025-09-15T22:12:34Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun03", "syringe_underlay_id": "CNO3BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "B9AE"}}}
+{"ts": "2025-09-15T22:12:59Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun04", "syringe_underlay_id": "CNO4BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "B193"}}}
+{"ts": "2025-09-15T22:13:36Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun05", "syringe_underlay_id": "CNO5BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "7B52"}}}
+{"ts": "2025-09-15T22:14:01Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun06", "syringe_underlay_id": "CNO6BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "47CE"}}}
+{"ts": "2025-09-15T22:14:30Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun07", "syringe_underlay_id": "CNO7BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "F36C"}}}
+{"ts": "2025-09-15T22:14:52Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun08", "syringe_underlay_id": "SAL1BATCH20250915", "assignment": {"physiology": {"agent": "saline", "label": "6942"}}}
+{"ts": "2025-09-15T22:15:20Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun09", "syringe_underlay_id": "CNO8BATCH20250915", "assignment": {"physiology": {"agent": "CNO", "label": "3090"}}}
+{"ts": "2025-09-15T22:15:50Z", "action": "overlay-physiology", "animal_id": "WT-finaldryrun10", "syringe_underlay_id": "SAL2BATCH20250915", "assignment": {"physiology": {"agent": "saline", "label": "EED7"}}}
