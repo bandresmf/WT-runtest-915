@@ -14,3 +14,8 @@
 2025-09-15T21:25:25Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun08 | sex=F | weight=310g
 2025-09-15T21:25:49Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun09 | sex=F | weight=296g
 2025-09-15T21:26:11Z | REGISTER-ANIMAL | animal_id=WT-finaldryrun10 | sex=F | weight=300g
+2025-09-15T21:29:43Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun06 | stage=VIRAL | aliquot_underlay_id=CC2 | viral_aliquot_assignment={'virus': {'agent': 'Cre-mCherry', 'label': 'AA42'}}
+2025-09-15T21:30:21Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun07 | stage=VIRAL | aliquot_underlay_id=CDC05 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': '6451'}}
+2025-09-15T21:31:31Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun08 | stage=VIRAL | aliquot_underlay_id=CDC6 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': '7706'}}
+2025-09-15T21:31:54Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun09 | stage=VIRAL | aliquot_underlay_id=CDC7 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': 'CCCF'}}
+2025-09-15T21:32:32Z | OVERLAY-ALIQUOT | animal_id=WT-finaldryrun10 | stage=VIRAL | aliquot_underlay_id=CDC8 | viral_aliquot_assignment={'virus': {'agent': 'Cre-DREADD-mCherry', 'label': 'FCCE'}}

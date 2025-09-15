@@ -74,6 +74,81 @@
           "label": "51F4"
         }
       }
+    },
+    {
+      "ts_overlay": "2025-09-15T21:29:42Z",
+      "animal": "WT-finaldryrun06",
+      "stage": "VIRAL",
+      "session": null,
+      "syringe_id": "CC2",
+      "label_id": "AA42",
+      "status": "issued",
+      "assignment": {
+        "virus": {
+          "agent": "Cre-mCherry",
+          "label": "AA42"
+        }
+      }
+    },
+    {
+      "ts_overlay": "2025-09-15T21:30:21Z",
+      "animal": "WT-finaldryrun07",
+      "stage": "VIRAL",
+      "session": null,
+      "syringe_id": "CDC05",
+      "label_id": "6451",
+      "status": "issued",
+      "assignment": {
+        "virus": {
+          "agent": "Cre-DREADD-mCherry",
+          "label": "6451"
+        }
+      }
+    },
+    {
+      "ts_overlay": "2025-09-15T21:31:31Z",
+      "animal": "WT-finaldryrun08",
+      "stage": "VIRAL",
+      "session": null,
+      "syringe_id": "CDC6",
+      "label_id": "7706",
+      "status": "issued",
+      "assignment": {
+        "virus": {
+          "agent": "Cre-DREADD-mCherry",
+          "label": "7706"
+        }
+      }
+    },
+    {
+      "ts_overlay": "2025-09-15T21:31:54Z",
+      "animal": "WT-finaldryrun09",
+      "stage": "VIRAL",
+      "session": null,
+      "syringe_id": "CDC7",
+      "label_id": "CCCF",
+      "status": "issued",
+      "assignment": {
+        "virus": {
+          "agent": "Cre-DREADD-mCherry",
+          "label": "CCCF"
+        }
+      }
+    },
+    {
+      "ts_overlay": "2025-09-15T21:32:32Z",
+      "animal": "WT-finaldryrun10",
+      "stage": "VIRAL",
+      "session": null,
+      "syringe_id": "CDC8",
+      "label_id": "FCCE",
+      "status": "issued",
+      "assignment": {
+        "virus": {
+          "agent": "Cre-DREADD-mCherry",
+          "label": "FCCE"
+        }
+      }
     }
   ]
 }

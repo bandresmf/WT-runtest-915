@@ -1,0 +1,35 @@
+{
+  "seed": "202509151727",
+  "assignments": {
+    "WT-finaldryrun06": {
+      "virus": {
+        "agent": "Cre-mCherry",
+        "label": "AA42"
+      }
+    },
+    "WT-finaldryrun07": {
+      "virus": {
+        "agent": "Cre-DREADD-mCherry",
+        "label": "6451"
+      }
+    },
+    "WT-finaldryrun08": {
+      "virus": {
+        "agent": "Cre-DREADD-mCherry",
+        "label": "7706"
+      }
+    },
+    "WT-finaldryrun09": {
+      "virus": {
+        "agent": "Cre-DREADD-mCherry",
+        "label": "CCCF"
+      }
+    },
+    "WT-finaldryrun10": {
+      "virus": {
+        "agent": "Cre-DREADD-mCherry",
+        "label": "FCCE"
+      }
+    }
+  }
+}
